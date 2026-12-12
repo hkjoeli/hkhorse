@@ -23,7 +23,7 @@
 <Tip Position="1" RunnerNumber="6" NameE="AMILOC" NameC="猛雷" JockeyNameE="H Doyle" JockeyNameC="杜苑欣"/>
 <Tip Position="2" RunnerNumber="2" NameE="NUMBERS" NameC="數字天文" JockeyNameE="K C Leung" JockeyNameC="梁家俊"/>
 <Tip Position="3" RunnerNumber="8" NameE="ROMANTIC THOR" NameC="浪漫戰神" JockeyNameE="C L Chau" JockeyNameC="周俊樂"/>
-<Tip Position="4" RunnerNumber="1" NameE="GIAVELLOTTO" NameC="遠飛標槍" JockeyNameE="O Murphy" JockeyNameC="莫艾誠"/>
+<Tip Position="4" RunnerNumber="3" NameE="LAND LEGEND" NameC="川河陸駒" JockeyNameE="D B McMonagle" JockeyNameC="麥文堅"/>
 </race>
 <race num="5">
 <Tip Position="1" RunnerNumber="6" NameE="CRIMSON FLASH" NameC="翠紅" JockeyNameE="A Atzeni" JockeyNameC="艾兆禮"/>
@@ -41,7 +41,7 @@
 <Tip Position="1" RunnerNumber="3" NameE="LAKE FOREST" NameC="湖林麗城" JockeyNameE="C Fallon" JockeyNameC="范奕倫"/>
 <Tip Position="2" RunnerNumber="12" NameE="CROWN BOARD" NameC="培育佳法" JockeyNameE="D Egan" JockeyNameC="易健寧"/>
 <Tip Position="3" RunnerNumber="6" NameE="NO LUNCH" NameC="午市無休" JockeyNameE="M Guyon" JockeyNameC="紀仁安"/>
-<Tip Position="4" RunnerNumber="13" NameE="STAR ANISE" NameC="星茴香" JockeyNameE="M Barzalona" JockeyNameC="巴米高"/>
+<Tip Position="4" RunnerNumber="10" NameE="COPARTNER PRANCE" NameC="合夥奔馳" JockeyNameE="D B McMonagle" JockeyNameC="麥文堅"/>
 </race>
 <race num="8">
 <Tip Position="1" RunnerNumber="6" NameE="DUREZZA" NameC="堅韌力" JockeyNameE="J Moreira" JockeyNameC="莫雷拉"/>
@@ -50,8 +50,8 @@
 <Tip Position="4" RunnerNumber="5" NameE="ZAYDANN" NameC="神彈力" JockeyNameE="M Barzalona" JockeyNameC="巴米高"/>
 </race>
 <race num="9">
-<Tip Position="1" RunnerNumber="3" NameE="PAKISTAN LEGACY" NameC="巴基之勝" JockeyNameE="M Barzalona" JockeyNameC="巴米高"/>
-<Tip Position="2" RunnerNumber="1" NameE="SWIFT ASCEND" NameC="駿步騰飛" JockeyNameE="J McDonald" JockeyNameC="麥道朗"/>
+<Tip Position="1" RunnerNumber="1" NameE="SWIFT ASCEND" NameC="駿步騰飛" JockeyNameE="J McDonald" JockeyNameC="麥道朗"/>
+<Tip Position="2" RunnerNumber="3" NameE="PAKISTAN LEGACY" NameC="巴基之勝" JockeyNameE="M Barzalona" JockeyNameC="巴米高"/>
 <Tip Position="3" RunnerNumber="5" NameE="GALACTIC VOYAGE" NameC="閃耀天河" JockeyNameE="D B McMonagle" JockeyNameC="麥文堅"/>
 <Tip Position="4" RunnerNumber="2" NameE="CIRCUIT GRAND SLAM" NameC="綫路滿貫" JockeyNameE="P N Wong" JockeyNameC="黃寶妮"/>
 </race>
