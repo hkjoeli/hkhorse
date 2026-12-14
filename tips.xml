@@ -1,65 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tips>
-<meeting date="13-12-2026" venue="ST" title="心水提供"/>
+<meeting date="16-12-2026" venue="HV" title="心水提供"/>
 <race num="1">
-<Tip Position="1" RunnerNumber="9" NameE="MABUBU" NameC="馬寶寶" JockeyNameE="M Barzalona" JockeyNameC="巴米高"/>
-<Tip Position="2" RunnerNumber="3" NameE="ROBOT STAR" NameC="機械之星" JockeyNameE="B Avdulla" JockeyNameC="艾道拿"/>
-<Tip Position="3" RunnerNumber="2" NameE="LITTLE GUT" NameC="小吉" JockeyNameE="C Williams" JockeyNameC="韋紀力"/>
-<Tip Position="4" RunnerNumber="11" NameE="VICTORY MOMENTUM" NameC="維港盛勢" JockeyNameE="M L Yeung" JockeyNameC="楊明綸"/>
+<Tip Position="1" RunnerNumber="4" NameE="GOLDEN FORTUNE" NameC="連連好運" JockeyNameE="R Ryan" JockeyNameC="黎應揚"/>
+<Tip Position="2" RunnerNumber="8" NameE="OUR LUCKY GLORY" NameC="多利神駒" JockeyNameE="J Orman" JockeyNameC="奧爾民"/>
+<Tip Position="3" RunnerNumber="2" NameE="POLAR PATCH" NameC="北極之錶" JockeyNameE="A Atzeni" JockeyNameC="艾兆禮"/>
+<Tip Position="4" RunnerNumber="1" NameE="KYOTO SPRING" NameC="機緣燦爛" JockeyNameE="K C Leung" JockeyNameC="梁家俊"/>
 </race>
 <race num="2">
-<Tip Position="1" RunnerNumber="1" NameE="FORERUNNER" NameC="博愛先鋒" JockeyNameE="C Williams" JockeyNameC="韋紀力"/>
-<Tip Position="2" RunnerNumber="2" NameE="LADY'S LOVE" NameC="愛馬心" JockeyNameE="R Ryan" JockeyNameC="黎應揚"/>
-<Tip Position="3" RunnerNumber="11" NameE="M M CONCORD" NameC="和光同塵" JockeyNameE="M Chadwick" JockeyNameC="蔡明紹"/>
-<Tip Position="4" RunnerNumber="5" NameE="HOT AIR BALLON" NameC="熱氣球" JockeyNameE="J Orman" JockeyNameC="奧爾民"/>
+<Tip Position="1" RunnerNumber="1" NameE="GET FRIENDLY" NameC="佳佳友" JockeyNameE="P N Wong" JockeyNameC="黃寶妮"/>
+<Tip Position="2" RunnerNumber="2" NameE="CLASSIC TRIPLE" NameC="經典多寶" JockeyNameE="M L Yeung" JockeyNameC="楊明綸"/>
+<Tip Position="3" RunnerNumber="11" NameE="SOLAR RIVER" NameC="洛河" JockeyNameE="H Doyle" JockeyNameC="杜苑欣"/>
+<Tip Position="4" RunnerNumber="12" NameE="THOUSAND CUPS" NameC="千杯" JockeyNameE="K Teetan" JockeyNameC="田泰安"/>
 </race>
 <race num="3">
-<Tip Position="1" RunnerNumber="13" NameE="MONDIAL" NameC="驥跑得" JockeyNameE="M Chadwick" JockeyNameC="蔡明紹"/>
-<Tip Position="2" RunnerNumber="6" NameE="JOLLY BRILLIANT" NameC="旌採" JockeyNameE="A Atzeni" JockeyNameC="艾兆禮"/>
-<Tip Position="3" RunnerNumber="1" NameE="KA YING GENERATION" NameC="嘉應傳承" JockeyNameE="J Moreira" JockeyNameC="莫雷拉"/>
-<Tip Position="4" RunnerNumber="5" NameE="GALLANT DREAM" NameC="駿夢飛凡" JockeyNameE="K C Leung" JockeyNameC="梁家俊"/>
+<Tip Position="1" RunnerNumber="4" NameE="FALCON HUNTER" NameC="靖哥哥" JockeyNameE="H Y Yuen" JockeyNameC="袁幸堯"/>
+<Tip Position="2" RunnerNumber="5" NameE="KACHOW" NameC="奮鬥車王" JockeyNameE="R Kingscote" JockeyNameC="金誠剛"/>
+<Tip Position="3" RunnerNumber="1" NameE="HONEST WITNESS" NameC="可靠大師" JockeyNameE="R Ryan" JockeyNameC="黎應揚"/>
+<Tip Position="4" RunnerNumber="3" NameE="OUTGATE" NameC="亞機拉" JockeyNameE="P N Wong" JockeyNameC="黃寶妮"/>
 </race>
 <race num="4">
-<Tip Position="1" RunnerNumber="6" NameE="AMILOC" NameC="猛雷" JockeyNameE="H Doyle" JockeyNameC="杜苑欣"/>
-<Tip Position="2" RunnerNumber="2" NameE="NUMBERS" NameC="數字天文" JockeyNameE="K C Leung" JockeyNameC="梁家俊"/>
-<Tip Position="3" RunnerNumber="8" NameE="ROMANTIC THOR" NameC="浪漫戰神" JockeyNameE="C L Chau" JockeyNameC="周俊樂"/>
-<Tip Position="4" RunnerNumber="3" NameE="LAND LEGEND" NameC="川河陸駒" JockeyNameE="D B McMonagle" JockeyNameC="麥文堅"/>
+<Tip Position="1" RunnerNumber="4" NameE="KYRUS TREASURE" NameC="家樂寶駒" JockeyNameE="D B McMonagle" JockeyNameC="麥文堅"/>
+<Tip Position="2" RunnerNumber="3" NameE="KINGLY DEMEANOR" NameC="竣誠駒" JockeyNameE="H Y Yuen" JockeyNameC="袁幸堯"/>
+<Tip Position="3" RunnerNumber="11" NameE="TAKE ACTION" NameC="先到先得" JockeyNameE="A Atzeni" JockeyNameC="艾兆禮"/>
+<Tip Position="4" RunnerNumber="8" NameE="FIREFOOT" NameC="風起雲湧" JockeyNameE="M Guyon" JockeyNameC="紀仁安"/>
 </race>
 <race num="5">
-<Tip Position="1" RunnerNumber="6" NameE="CRIMSON FLASH" NameC="翠紅" JockeyNameE="A Atzeni" JockeyNameC="艾兆禮"/>
-<Tip Position="2" RunnerNumber="5" NameE="PAIR POLLUX" NameC="巨星配對" JockeyNameE="Y Iwata" JockeyNameC="岩田康誠"/>
-<Tip Position="3" RunnerNumber="2" NameE="FAST NETWORK" NameC="舉步生風" JockeyNameE="J McDonald" JockeyNameC="麥道朗"/>
-<Tip Position="4" RunnerNumber="1" NameE="KA YING RISING" NameC="嘉應高昇" JockeyNameE="Z Purton" JockeyNameC="潘頓"/>
+<Tip Position="1" RunnerNumber="8" NameE="POSITIVE SMILE" NameC="心雄雄" JockeyNameE="M L Yeung" JockeyNameC="楊明綸"/>
+<Tip Position="2" RunnerNumber="1" NameE="GIANT LEAP" NameC="日馳千里" JockeyNameE="H Y Yuen" JockeyNameC="袁幸堯"/>
+<Tip Position="3" RunnerNumber="2" NameE="GOLDEN CHAMP" NameC="黃金大亨" JockeyNameE="H Doyle" JockeyNameC="杜苑欣"/>
+<Tip Position="4" RunnerNumber="12" NameE="BLASTED TALENT" NameC="疾風財子" JockeyNameE="S Osborne" JockeyNameC="奧璇璧"/>
 </race>
 <race num="6">
-<Tip Position="1" RunnerNumber="5" NameE="AKASHVANI" NameC="天星" JockeyNameE="B Avdulla" JockeyNameC="艾道拿"/>
-<Tip Position="2" RunnerNumber="12" NameE="SILENT FORGE" NameC="小丰匠" JockeyNameE="K C Leung" JockeyNameC="梁家俊"/>
-<Tip Position="3" RunnerNumber="4" NameE="EMPEROR'S TALENT" NameC="君子愛才" JockeyNameE="C L Chau" JockeyNameC="周俊樂"/>
-<Tip Position="4" RunnerNumber="1" NameE="SOVEREIGN FUND" NameC="金牌活力" JockeyNameE="K Teetan" JockeyNameC="田泰安"/>
+<Tip Position="1" RunnerNumber="6" NameE="CLASS" NameC="大文豪" JockeyNameE="R Ryan" JockeyNameC="黎應揚"/>
+<Tip Position="2" RunnerNumber="9" NameE="FAST SPEED" NameC="勁步速" JockeyNameE="M Chadwick" JockeyNameC="蔡明紹"/>
+<Tip Position="3" RunnerNumber="1" NameE="EXCEED THE LIMIT" NameC="星願無限" JockeyNameE="H Doyle" JockeyNameC="杜苑欣"/>
+<Tip Position="4" RunnerNumber="2" NameE="STORMI" NameC="翠兒威威" JockeyNameE="H Y Yuen" JockeyNameC="袁幸堯"/>
 </race>
 <race num="7">
-<Tip Position="1" RunnerNumber="3" NameE="LAKE FOREST" NameC="湖林麗城" JockeyNameE="C Fallon" JockeyNameC="范奕倫"/>
-<Tip Position="2" RunnerNumber="12" NameE="CROWN BOARD" NameC="培育佳法" JockeyNameE="D Egan" JockeyNameC="易健寧"/>
-<Tip Position="3" RunnerNumber="6" NameE="NO LUNCH" NameC="午市無休" JockeyNameE="M Guyon" JockeyNameC="紀仁安"/>
-<Tip Position="4" RunnerNumber="10" NameE="COPARTNER PRANCE" NameC="合夥奔馳" JockeyNameE="D B McMonagle" JockeyNameC="麥文堅"/>
+<Tip Position="1" RunnerNumber="1" NameE="SPEEDY POWER" NameC="閃電奇駿" JockeyNameE="H Y Yuen" JockeyNameC="袁幸堯"/>
+<Tip Position="2" RunnerNumber="3" NameE="PERFECT ONE" NameC="通情達理" JockeyNameE="P N Wong" JockeyNameC="黃寶妮"/>
+<Tip Position="3" RunnerNumber="5" NameE="CYCLOTRON" NameC="沐風凜凜" JockeyNameE="K C Leung" JockeyNameC="梁家俊"/>
+<Tip Position="4" RunnerNumber="12" NameE="NOBLE FANS" NameC="魅力知福" JockeyNameE="A Atzeni" JockeyNameC="艾兆禮"/>
 </race>
 <race num="8">
-<Tip Position="1" RunnerNumber="6" NameE="DUREZZA" NameC="堅韌力" JockeyNameE="J Moreira" JockeyNameC="莫雷拉"/>
-<Tip Position="2" RunnerNumber="4" NameE="SIR DELIUS" NameC="國民樂派" JockeyNameE="C Williams" JockeyNameC="韋紀力"/>
-<Tip Position="3" RunnerNumber="2" NameE="MAP OF STARS" NameC="星羅圖" JockeyNameE="J Doyle" JockeyNameC="杜俊誠"/>
-<Tip Position="4" RunnerNumber="5" NameE="ZAYDANN" NameC="神彈力" JockeyNameE="M Barzalona" JockeyNameC="巴米高"/>
+<Tip Position="1" RunnerNumber="1" NameE="ARMOR GOLDEN EAGLE" NameC="穿甲金鷹" JockeyNameE="A Atzeni" JockeyNameC="艾兆禮"/>
+<Tip Position="2" RunnerNumber="5" NameE="PRECISION TIME" NameC="天時威威" JockeyNameE="J Orman" JockeyNameC="奧爾民"/>
+<Tip Position="3" RunnerNumber="2" NameE="HAPPY BOSS" NameC="開心老闆" JockeyNameE="L Ferraris" JockeyNameC="霍宏聲"/>
+<Tip Position="4" RunnerNumber="12" NameE="SAINT OF THE SEA" NameC="勝本善" JockeyNameE="K Teetan" JockeyNameC="田泰安"/>
 </race>
 <race num="9">
-<Tip Position="1" RunnerNumber="1" NameE="SWIFT ASCEND" NameC="駿步騰飛" JockeyNameE="J McDonald" JockeyNameC="麥道朗"/>
-<Tip Position="2" RunnerNumber="3" NameE="PAKISTAN LEGACY" NameC="巴基之勝" JockeyNameE="M Barzalona" JockeyNameC="巴米高"/>
-<Tip Position="3" RunnerNumber="5" NameE="GALACTIC VOYAGE" NameC="閃耀天河" JockeyNameE="D B McMonagle" JockeyNameC="麥文堅"/>
-<Tip Position="4" RunnerNumber="2" NameE="CIRCUIT GRAND SLAM" NameC="綫路滿貫" JockeyNameE="P N Wong" JockeyNameC="黃寶妮"/>
-</race>
-<race num="10">
-<Tip Position="1" RunnerNumber="8" NameE="SALON S" NameC="極上紗瓏" JockeyNameE="M F Poon" JockeyNameC="潘明輝"/>
-<Tip Position="2" RunnerNumber="1" NameE="KA YING ATTACK" NameC="嘉應奇兵" JockeyNameE="C L Chau" JockeyNameC="周俊樂"/>
-<Tip Position="3" RunnerNumber="2" NameE="TOMODACHI KOKOROE" NameC="好友心得" JockeyNameE="D B McMonagle" JockeyNameC="麥文堅"/>
-<Tip Position="4" RunnerNumber="7" NameE="DANDY LION" NameC="勇獅王" JockeyNameE="H Doyle" JockeyNameC="杜苑欣"/>
+<Tip Position="1" RunnerNumber="8" NameE="GEORGIAN SIGMA" NameC="佐治傳奇" JockeyNameE="Y L Chung" JockeyNameC="鍾易禮"/>
+<Tip Position="2" RunnerNumber="11" NameE="RED SEA" NameC="赤海" JockeyNameE="H Doyle" JockeyNameC="杜苑欣"/>
+<Tip Position="3" RunnerNumber="2" NameE="JUMBO BLESSING" NameC="福進" JockeyNameE="E C W Wong" JockeyNameC="黃智弘"/>
+<Tip Position="4" RunnerNumber="3" NameE="LIGHTNESS OF MUSIC" NameC="駿馬之曲" JockeyNameE="H Y Yuen" JockeyNameC="袁幸堯"/>
 </race>
 <!--
 <trackside text=""/>
