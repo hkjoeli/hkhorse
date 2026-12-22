@@ -3,8 +3,8 @@
 <meeting date="23-12-2026" venue="HV" title="心水提供"/>
 <race num="1">
 <Tip Position="1" RunnerNumber="6" NameE="WINNING DIAMOND" NameC="鑽得勝" JockeyNameE="R Kingscote" JockeyNameC="金誠剛"/>
-<Tip Position="2" RunnerNumber="1" NameE="FAMILY FORTUNE" NameC="富裕君子" JockeyNameE="D B McMonagle" JockeyNameC="麥文堅"/>
-<Tip Position="3" RunnerNumber="4" NameE="JOLLY COMPANION" NameC="良駒好友" JockeyNameE="M Guyon" JockeyNameC="紀仁安"/>
+<Tip Position="2" RunnerNumber="4" NameE="JOLLY COMPANION" NameC="良駒好友" JockeyNameE="M Guyon" JockeyNameC="紀仁安"/>
+<Tip Position="3" RunnerNumber="1" NameE="FAMILY FORTUNE" NameC="富裕君子" JockeyNameE="D B McMonagle" JockeyNameC="麥文堅"/>
 <Tip Position="4" RunnerNumber="8" NameE="MULTISUPERSTAR" NameC="萬事勝利" JockeyNameE="M Chadwick" JockeyNameC="蔡明紹"/>
 </race>
 <race num="2">
@@ -29,7 +29,7 @@
 <Tip Position="1" RunnerNumber="2" NameE="CALL ME TOPSEED" NameC="傲視同群" JockeyNameE="J Orman" JockeyNameC="奧爾民"/>
 <Tip Position="2" RunnerNumber="8" NameE="AMAZING AWARD" NameC="奮鬥輝煌" JockeyNameE="K Teetan" JockeyNameC="田泰安"/>
 <Tip Position="3" RunnerNumber="1" NameE="ACE" NameC="部族高手" JockeyNameE="R Ryan" JockeyNameC="黎應揚"/>
-<Tip Position="4" RunnerNumber="6" NameE="STORM RUNNER" NameC="步風雷" JockeyNameE="H Y Yuen" JockeyNameC="袁幸堯"/>
+<Tip Position="4" RunnerNumber="4" NameE="WITHOUT RHYME" NameC="御登" JockeyNameE="Y L Chung" JockeyNameC="鍾易禮"/>
 </race>
 <race num="6">
 <Tip Position="1" RunnerNumber="5" NameE="STANLEY EXPRESS" NameC="勝於藍" JockeyNameE="B Avdulla" JockeyNameC="艾道拿"/>
@@ -40,8 +40,8 @@
 <race num="7">
 <Tip Position="1" RunnerNumber="7" NameE="LIVE WIRE" NameC="烈焰光芒" JockeyNameE="H Doyle" JockeyNameC="杜苑欣"/>
 <Tip Position="2" RunnerNumber="10" NameE="VIRTUS GLORY" NameC="明德輝煌" JockeyNameE="H Y Yuen" JockeyNameC="袁幸堯"/>
-<Tip Position="3" RunnerNumber="2" NameE="DAZZLING BLUE" NameC="藍美驕陽" JockeyNameE="B Avdulla" JockeyNameC="艾道拿"/>
-<Tip Position="4" RunnerNumber="6" NameE="AESTHETIC AURA" NameC="唯美動人" JockeyNameE="M F Poon" JockeyNameC="潘明輝"/>
+<Tip Position="3" RunnerNumber="6" NameE="AESTHETIC AURA" NameC="唯美動人" JockeyNameE="M F Poon" JockeyNameC="潘明輝"/>
+<Tip Position="4" RunnerNumber="2" NameE="DAZZLING BLUE" NameC="藍美驕陽" JockeyNameE="B Avdulla" JockeyNameC="艾道拿"/>
 </race>
 <race num="8">
 <Tip Position="1" RunnerNumber="4" NameE="LUCRATIVE EIGHT" NameC="利高八斗" JockeyNameE="M Guyon" JockeyNameC="紀仁安"/>
